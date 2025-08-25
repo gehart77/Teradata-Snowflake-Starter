@@ -1,0 +1,18 @@
+{
+  "teradata": {
+    "host": "td.example.com",
+    "user": "<user>",
+    "password": "<secret>",
+    "database": "<db>"
+  },
+  "snowflake": {
+    "account": "<acct>",
+    "user": "<user>",
+    "password": "<secret>",
+    "warehouse": "<wh>",
+    "database": "<db>",
+    "schema": "<schema>"
+  },
+  "stage": "@my_ext_stage",
+  "cloud_path": "s3://bucket/prefix/"
+}

@@ -1,0 +1,2 @@
+wave,owner,object_type,db,schema,name,eta,risk
+1,alice,table,SALES,PRD,ORDERS,2025-09-15,high-late-arrivals

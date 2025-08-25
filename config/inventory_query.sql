@@ -1,0 +1,2 @@
+-- Example: pull objects and usage from Teradata dictionary (fill with your query)
+-- SELECT DatabaseName, TableName, RowCount, LastAccessTimeStamp FROM DBC.TablesV ...;
